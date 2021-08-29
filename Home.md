@@ -1,0 +1,5 @@
+This is my first serious attempt at writing a program in PowerBasic. Although PowerBasic appears to have many similarities with QuickBasic/QBasic with which I am familiar there are several more advanced features which I have seen in assembly language (more ways to directly access memory, for example) and Visual Basic (more ways of dealing with strings and arrays, for example). So while many of these features aren't exactly new to me, it's going to take a while to get used to how exactly they work in PowerBasic.
+
+While I am not likely to completely restructure my Tetris program or am about to add radical new features I am willing to accept suggestions as to how I can better use the features offered by PowerBasic.
+
+I have a lot of experience in programming already, and while I am willing to broaden my horizon, I ultimately write the projects for a hobby. I am not striving for high-performance, perfect or flashy programs. There are a few exceptions where I did try to seriously create a more useful program (Query Assistant for example) but even with those projects there is a limit on how far I am willing to go.
